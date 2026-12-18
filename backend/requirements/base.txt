@@ -8,4 +8,4 @@ Pillow>=11.0,<12
 gunicorn>=26.2,<27
 # Native-text PDF import (born-digital papers). Pure Python, no OCR and no model
 # credentials: P1-01 must work without an AI provider.
-pypdf>=5.1,<6
+pypdf>=6.21.4,<7
