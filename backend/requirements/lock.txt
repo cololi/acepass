@@ -30,7 +30,7 @@ python-dateutil==2.9.0.post0
 redis==6.4.0
 ruff==0.16.9
 six==1.17.0
-sqlparse==0.6.0
+sqlparse==0.6.1
 typing-inspection==0.4.4
 typing_extensions==4.16.0
 tzdata==2026.4
